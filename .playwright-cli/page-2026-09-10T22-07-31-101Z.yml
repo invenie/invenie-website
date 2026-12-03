@@ -162,7 +162,7 @@
             - /url: faqs.html
         - generic [ref=f11e212]:
           - link [ref=f11e213] [cursor=pointer]:
-            - /url: https://www.instagram.com/app_invenie/
+            - /url: https://www.instagram.com/app.invenie/
             - generic [aria-hidden] [ref=f11e214]: 
           - link [ref=f11e215] [cursor=pointer]:
             - /url: https://www.linkedin.com/company/invenie

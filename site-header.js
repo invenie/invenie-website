@@ -1,92 +1,57 @@
 (function () {
   const root = document.getElementById('site-header');
   if (!root) return;
-
-  const page = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase();
-  const isHome = page === 'index.html' || page === '';
-  const isSolutions = page === 'solutions.html';
-  const isPricing = page === 'pricing.html';
-  const isAbout = page === 'about.html';
-  const isResource = page === 'blog.html' || page === 'faqs.html' || page === 'article.html';
-  const contactHref = isHome ? '#sm5exha' : 'index.html#sm5exha';
-
-  const activeClass = ' text-[var(--primary-color)] font-semibold';
-  const linkClass = (active) => `transition ease-linear md:hover:text-black${active ? activeClass : ''}`;
-
+  const page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+  const home = page === 'index.html';
+  const resources = ['blog.html', 'article.html', 'faqs.html'].includes(page);
+  const contact = home ? '#sm5exha' : 'index.html#sm5exha';
+  const active = (pages) => pages.includes(page) ? ' aria-current="page"' : '';
+  const chevron = '<svg class="header-chevron" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="m3.5 5.25 3.5 3.5 3.5-3.5"/></svg>';
   root.innerHTML = `
-    <header class="relative z-50 border-b border-[var(--light-border-color)] bg-[#faf8f4] code-section" id="slmdvhf">
-      <nav class="2xl:text-base">
-        <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-6">
-          <a class="block" href="index.html">
-            <img src="./public/logos/dark_primary_logo_invenie.png" alt="Invenie Logo" class="h-16 w-auto dont-replace">
-          </a>
-          <div class="header-menu-toggle">
-            <button id="mobile-menu-button" type="button" class="toggleMenu" aria-controls="navigation-menu" aria-expanded="false" aria-label="Navigation Menu">
-              <i class="fa-regular fa-bars text-2xl" aria-hidden="true"></i>
-            </button>
+    <header class="site-header">
+      <nav class="header-inner" aria-label="Main navigation">
+        <a class="header-logo" href="index.html" aria-label="Invenie home"><img src="${home ? 'public/logos/White_Primary_logo_invenie.png' : 'public/logos/dark_primary_logo_invenie.png'}" alt="Invenie"></a>
+        <button class="header-toggle" id="mobile-menu-button" type="button" aria-controls="navigation-menu" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+        <div class="header-menu" id="navigation-menu">
+          <div class="header-menu-main">
+            <div class="header-dropdown">
+              <button type="button" class="header-drop-button" aria-controls="features-menu" aria-expanded="false"${active(['solutions.html'])}>Features ${chevron}</button>
+              <div class="header-drop-panel" id="features-menu">
+                <div><small>SELL</small><a href="${home ? '#sales' : 'index.html#sales'}">Sales & POS<span>Record every sale</span></a><a href="${home ? '#channels' : 'index.html#channels'}">Online Storefront<span>Give customers a place to shop</span></a><a href="${home ? '#channels' : 'index.html#channels'}">Sales Links<span>Share a checkout link</span></a><a href="${home ? '#channels' : 'index.html#channels'}">Website Widgets<span>Embed products on your website</span></a><a href="${home ? '#channels' : 'index.html#channels'}">WhatsApp Catalog<span>Coming to Invenie</span></a></div>
+                <div><small>MANAGE</small><a href="${home ? '#inventory' : 'index.html#inventory'}">Inventory<span>Know what is in stock</span></a><a href="${home ? '#operations' : 'index.html#operations'}">Branches & staff<span>Keep operations visible</span></a><small>UNDERSTAND</small><a href="${home ? '#insights' : 'index.html#insights'}">Reports & AI Assistant<span>Get answers from your records</span></a><a href="${home ? '#automation' : 'index.html#automation'}">AI Agents<span>Coming to Invenie</span></a><a href="${home ? '#app-store' : 'index.html#app-store'}">App Store<span>Add capabilities as you grow</span></a></div>
+              </div>
+            </div>
+            <a href="${home ? '#who-its-for' : 'index.html#who-its-for'}">Who it's for</a>
+            <a href="pricing.html"${active(['pricing.html'])}>Pricing</a>
+            <div class="header-dropdown compact"><button type="button" class="header-drop-button" aria-controls="resources-menu" aria-expanded="false"${resources ? ' aria-current="page"' : ''}>Resources ${chevron}</button><div class="header-drop-panel" id="resources-menu"><a href="blog.html">Blog</a><a href="faqs.html">FAQs</a><a href="about.html">About Invenie</a><a href="${contact}">Contact</a></div></div>
           </div>
-          <div id="navigation-menu" class="hidden absolute left-0 top-full w-screen bg-[#ffffff] pb-4 lg:static lg:flex flex-1 lg:items-center lg:justify-between lg:bg-transparent lg:pb-0">
-            <ul class="flex flex-col lg:px-6 lg:flex-row flex-1 lg:justify-center lg:items-center lg:space-y-0 lg:space-x-8">
-              <li class="flex items-center p-2 border-t border-gray-200 lg:border-t-transparent lg:p-0">
-                <a href="solutions.html" class="${linkClass(isSolutions)}">Solutions</a>
-              </li>
-              <li class="flex items-center p-2 border-t border-gray-200 lg:border-t-transparent lg:p-0">
-                <a href="pricing.html" class="${linkClass(isPricing)}">Pricing</a>
-              </li>
-              <li class="flex items-center p-2 border-t border-gray-200 lg:border-t-transparent lg:p-0">
-                <div class="group relative">
-                  <button id="resources-menu-button" type="button" class="${linkClass(isResource)} flex items-center" aria-controls="resources-menu" aria-expanded="false">
-                    <span>Resources</span>
-                    <i class="fa-regular fa-chevron-down ml-1 transition-transform lg:group-hover:rotate-180" aria-hidden="true"></i>
-                  </button>
-                  <div id="resources-menu" class="left-0 top-full z-50 hidden w-full text-black lg:absolute lg:w-[260px] lg:pt-2 lg:group-hover:block">
-                    <div class="mt-2 bg-white p-1.5 lg:rounded-lg lg:border lg:border-gray-200 lg:shadow-sm">
-                      <a class="block cursor-pointer border-b border-solid px-3 py-1.5 hover:bg-[#1900410a] lg:py-3 lg:font-medium${(page === 'blog.html' || page === 'article.html') ? activeClass : ''}" href="blog.html">Blog</a>
-                      <a class="block cursor-pointer px-3 py-1.5 hover:bg-[#1900410a] lg:py-3 lg:font-medium${page === 'faqs.html' ? activeClass : ''}" href="faqs.html">FAQs</a>
-                    </div>
-                  </div>
-                </div>
-              </li>
-              <li class="flex items-center p-2 border-t border-gray-200 lg:border-t-transparent lg:p-0"><a href="about.html" class="${linkClass(isAbout)}">About</a></li>
-              <li class="flex items-center p-2 border-t border-gray-200 lg:border-t-transparent lg:p-0">
-                <a href="${contactHref}" class="${linkClass(false)}">Contact</a>
-              </li>
-            </ul>
-
-          </div>
-          <a class="pricing-button header-start-free" href="https://app.invenie.com/create-account">Start Free</a>
+          <div class="header-actions"><a class="header-login" href="https://app.invenie.com">Log in</a><a class="header-cta" href="https://app.invenie.com/create-account">Start free </a></div>
         </div>
       </nav>
-    </header>
-  `;
-
-  const mobileButton = root.querySelector('#mobile-menu-button');
-  const navigationMenu = root.querySelector('#navigation-menu');
-  const resourcesButton = root.querySelector('#resources-menu-button');
-  const resourcesMenu = root.querySelector('#resources-menu');
-
-  if (mobileButton && navigationMenu) {
-    mobileButton.addEventListener('click', function () {
-      const expanded = mobileButton.getAttribute('aria-expanded') === 'true';
-      mobileButton.setAttribute('aria-expanded', String(!expanded));
-      navigationMenu.classList.toggle('hidden', expanded);
+    </header>`;
+  const menu = root.querySelector('#navigation-menu');
+  const toggle = root.querySelector('#mobile-menu-button');
+  toggle.addEventListener('click', () => {
+    const open = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    menu.classList.toggle('is-open', open);
+  });
+  root.querySelectorAll('.header-drop-button').forEach(button => {
+    button.addEventListener('click', () => {
+      const open = button.getAttribute('aria-expanded') !== 'true';
+      root.querySelectorAll('.header-drop-button').forEach(other => other.setAttribute('aria-expanded', 'false'));
+      button.setAttribute('aria-expanded', String(open));
     });
-  }
-
-  if (resourcesButton && resourcesMenu) {
-    resourcesButton.addEventListener('click', function () {
-      const expanded = resourcesButton.getAttribute('aria-expanded') === 'true';
-      resourcesButton.setAttribute('aria-expanded', String(!expanded));
-      resourcesMenu.classList.toggle('hidden', expanded);
-    });
-
-    resourcesButton.addEventListener('blur', function () {
-      window.setTimeout(function () {
-        if (!resourcesMenu.matches(':hover') && !resourcesButton.matches(':hover')) {
-          resourcesButton.setAttribute('aria-expanded', 'false');
-          resourcesMenu.classList.add('hidden');
-        }
-      }, 150);
-    });
-  }
+  });
+  document.addEventListener('click', event => {
+    if (!root.contains(event.target)) root.querySelectorAll('.header-drop-button').forEach(button => button.setAttribute('aria-expanded', 'false'));
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      root.querySelectorAll('.header-drop-button').forEach(button => button.setAttribute('aria-expanded', 'false'));
+      toggle.setAttribute('aria-expanded', 'false');
+      menu.classList.remove('is-open');
+    }
+  });
 })();

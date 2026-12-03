@@ -4,7 +4,6 @@
     <script>window.LANDING_SITE_ID = 'LS-laa4bu20im'</script>
     <script>window.LANDING_SITE_CONTACT_US_URL = 'https://oaojaap5re2buacyhw4cycgvza0shopu.lambda-url.us-east-2.on.aws/'</script>
     <script>window.LANDING_SITE_WAITLIST_URL = 'https://bdldawixswmdefh3p6np22gydi0ojqed.lambda-url.us-east-2.on.aws/'</script>
-    <script src="/public/main.umd.js"></script>
 
     <meta charset="utf-8">
     <title>Invenie Pricing | Start Free and Grow Your Operations</title>
@@ -31,6 +30,7 @@
       >
     </noscript>
     <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="header.css">
   </head>
   <body class="pricing-page">
     <div id="site-header"></div>
@@ -116,7 +116,7 @@
                 <span data-period>/ month</span>
               </div>
               <p class="pricing-price-note">Annual: ₦108,000/year, equal to ₦9,000/month.</p>
-              <p class="pricing-trial-note" data-trial>Eligible businesses can try their first paid monthly plan free for 14 days.</p>
+              <p class="pricing-trial-note" data-trial>Try your first paid monthly plan free for 14 days.</p>
               <a class="pricing-button" href="https://app.invenie.com">Choose Growth</a>
               <ul class="pricing-feature-list">
                 <li>Core features in Starter, plus expanded workflows</li>
@@ -140,7 +140,7 @@
                 <span data-period>/ month</span>
               </div>
               <p class="pricing-price-note">Annual: ₦162,000/year, equal to ₦13,500/month.</p>
-              <p class="pricing-trial-note" data-trial>Eligible businesses can try their first paid monthly plan free for 14 days.</p>
+              <p class="pricing-trial-note" data-trial>Try your first paid monthly plan free for 14 days.</p>
               <a class="pricing-button" href="https://app.invenie.com">Choose Full Operations</a>
               <ul class="pricing-feature-list">
                 <li>Everything in Growth</li>
@@ -181,51 +181,51 @@
               <tbody>
                 <tr>
                   <td>Core inventory, stock-in, sales, low-stock visibility</td>
-                  <td class="pricing-check">✓</td>
-                  <td class="pricing-check">✓</td>
-                  <td class="pricing-check">✓</td>
+                  <td class="pricing-check">Included</td>
+                  <td class="pricing-check">Included</td>
+                  <td class="pricing-check">Included</td>
                 </tr>
                 <tr>
                   <td>Product packages, pricing, and AI assistant access</td>
-                  <td class="pricing-check">✓</td>
-                  <td class="pricing-check">✓</td>
-                  <td class="pricing-check">✓</td>
+                  <td class="pricing-check">Included</td>
+                  <td class="pricing-check">Included</td>
+                  <td class="pricing-check">Included</td>
                 </tr>
                 <tr>
                   <td>Supplier management</td>
                   <td class="pricing-dash">—</td>
-                  <td class="pricing-check">✓</td>
-                  <td class="pricing-check">✓</td>
+                  <td class="pricing-check">Included</td>
+                  <td class="pricing-check">Included</td>
                 </tr>
                 <tr>
                   <td>User and role management</td>
                   <td class="pricing-dash">—</td>
-                  <td class="pricing-check">✓</td>
-                  <td class="pricing-check">✓</td>
+                  <td class="pricing-check">Included</td>
+                  <td class="pricing-check">Included</td>
                 </tr>
                 <tr>
                   <td>Stock adjustment approvals, audit trail, notifications</td>
                   <td class="pricing-dash">—</td>
-                  <td class="pricing-check">✓</td>
-                  <td class="pricing-check">✓</td>
+                  <td class="pricing-check">Included</td>
+                  <td class="pricing-check">Included</td>
                 </tr>
                 <tr>
                   <td>Branch management and multiple locations</td>
                   <td class="pricing-dash">—</td>
                   <td class="pricing-dash">—</td>
-                  <td class="pricing-check">✓</td>
+                  <td class="pricing-check">Included</td>
                 </tr>
                 <tr>
                   <td>Requisitions, issuance, receiving, and inter-branch movement</td>
                   <td class="pricing-dash">—</td>
                   <td class="pricing-dash">—</td>
-                  <td class="pricing-check">✓</td>
+                  <td class="pricing-check">Included</td>
                 </tr>
                 <tr>
                   <td>Branch dashboards and cross-branch operational visibility</td>
                   <td class="pricing-dash">—</td>
                   <td class="pricing-dash">—</td>
-                  <td class="pricing-check">✓</td>
+                  <td class="pricing-check">Included</td>
                 </tr>
               </tbody>
             </table>
@@ -258,7 +258,7 @@
             </article>
             <article>
               <h3>Is Storefront included?</h3>
-              <p>Storefront is in Beta for eligible businesses. Activation and pricing are separate from the plan comparison above; check availability in the app before relying on it.</p>
+              <p>Discover Online Storefront in the Invenie App Store and give customers a place to browse your products.</p>
             </article>
             <article>
               <h3>Which plan supports branches?</h3>
@@ -292,7 +292,7 @@
           <a href="index.html#sm5exha">Contact</a>
         </div>
         <div class="pricing-social-links">
-          <a href="https://www.instagram.com/app_invenie/" aria-label="Instagram">
+          <a href="https://www.instagram.com/app.invenie/" aria-label="Instagram">
             <i class="fa-brands fa-instagram" aria-hidden="true"></i>
           </a>
           <a href="https://www.linkedin.com/company/invenie" aria-label="LinkedIn">
@@ -333,7 +333,7 @@
           trialNotes.forEach(function (note) {
             note.textContent = annual
               ? 'Annual plans are billed once per year.'
-              : 'Eligible businesses can try their first paid monthly plan free for 14 days.';
+              : 'Try your first paid monthly plan free for 14 days.';
           });
         }
 
