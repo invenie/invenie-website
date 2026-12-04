@@ -23,3 +23,6 @@
   .home-page .header-menu-main>a,.home-page .header-drop-button{border-bottom-color:#ffffff20}
   .home-page .header-drop-panel{background:#fff}
 }
+
+.site-header .header-demo{white-space:nowrap;text-decoration:underline;text-decoration-color:#1ba8ce;text-underline-offset:6px}
+@media(max-width:1050px){.site-header .header-demo{text-align:center;padding:8px 0}}

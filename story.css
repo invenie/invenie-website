@@ -34,9 +34,24 @@
 
 .inventory-story{background:#fff}
 .inventory-story-grid{display:grid;grid-template-columns:.78fr 1.22fr;align-items:center;gap:clamp(42px,7vw,100px)}
-.inventory-photo{position:relative;min-width:0;height:520px;overflow:hidden;border-radius:16px;background:#ced9d4}
-.inventory-photo>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 46%}
+.inventory-visual{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:13px;min-width:0;height:520px;padding:25px;overflow:hidden;border-radius:16px;background:#e8f1f0}
+.inventory-visual-heading{display:flex;justify-content:space-between;gap:12px;color:#46737b;font:800 10px Manrope,sans-serif;letter-spacing:.12em}
+.inventory-visual-heading span:last-child{color:#718d91}
+.inventory-value-card,.inventory-stat-card{border:1px solid #d3e2e3;border-radius:14px;background:#fff;box-shadow:0 10px 24px #143e4510}
+.inventory-value-card{display:flex;align-items:center;gap:21px;padding:24px}
+.inventory-value-icon{display:grid;flex:none;place-items:center;width:70px;height:70px;border-radius:13px;background:#ebf6f8;color:#1ba8ce}
+.inventory-value-icon svg{width:34px;height:34px}
+.inventory-value-card>div>span,.inventory-stat-card>span{color:#55727a;font:700 11px Manrope,sans-serif;letter-spacing:.09em}
+.inventory-value-card strong{display:block;margin-top:8px;color:#071820;font:800 clamp(22px,2.3vw,29px)/1.05 Manrope,sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.inventory-value-card strong small{display:block;margin-bottom:4px;font-size:12px;letter-spacing:.08em}
+.inventory-value-card p{margin:9px 0 0;color:#54717a;font-size:12px}
+.inventory-stat-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.inventory-stat-card{position:relative;min-width:0;padding:17px 20px;overflow:hidden}
+.inventory-stat-card strong{display:block;margin:5px 0 1px;color:#0e303b;font:800 30px/1.1 Manrope,sans-serif;letter-spacing:-.04em}
+.inventory-stat-card small{color:#667f86;font-size:11px}
+.inventory-barcode{position:absolute;right:19px;bottom:20px;width:38px;height:27px;background:repeating-linear-gradient(90deg,#1c4d58 0 2px,transparent 2px 4px,#1c4d58 4px 5px,transparent 5px 8px)}
 .inventory-float{position:absolute;right:22px;bottom:22px;width:min(280px,58%);padding:18px;border:1px solid #d8e6e7;border-radius:10px;background:#fff;box-shadow:0 16px 36px #0718203b}
+.inventory-visual .inventory-float{position:relative;right:auto;bottom:auto;justify-self:end;width:min(100%,280px);box-shadow:0 12px 28px #143e4524}
 .inventory-float>span,.inventory-float small{display:block;color:#5a7780;font-size:9px;font-weight:800;letter-spacing:.1em}
 .inventory-float strong{display:block;margin-top:10px;color:#071820;font:800 17px Manrope,sans-serif}
 .inventory-float p{margin:4px 0 14px;color:#54717a;font-size:11px}
@@ -212,7 +227,7 @@
   .audience-types{min-height:270px}
   .audience-detail{display:block;min-height:270px}
   .inventory-story-grid,.operations-story,.app-store-story{grid-template-columns:1fr;gap:35px}
-  .inventory-photo{height:450px}
+  .inventory-visual{height:490px}
   .sales-story-frame{display:flex;flex-direction:column;align-items:flex-start;min-height:0}
   .sales-story-copy{position:relative;z-index:1}
   .sales-story .sale-receipt{position:relative;right:auto;bottom:auto;width:min(100%,320px);margin:35px 0 0;transform:none}
@@ -248,8 +263,19 @@
   .audience-types{grid-template-columns:1fr 1fr;column-gap:18px;min-height:0}
   .audience-types span{font-size:12px}
   .audience-detail{height:180px;min-height:0}
-  .inventory-photo{height:390px}
-  .inventory-float{right:10px;bottom:10px;width:220px;padding:12px}
+  .inventory-visual{height:auto;min-height:450px;padding:18px;gap:10px}
+  .inventory-visual-heading{font-size:8px}
+  .inventory-value-card{gap:12px;padding:16px}
+  .inventory-value-icon{width:48px;height:48px}
+  .inventory-value-icon svg{width:27px;height:27px}
+  .inventory-value-card strong{font-size:clamp(18px,5.8vw,25px)}
+  .inventory-value-card p{font-size:10px}
+  .inventory-stat-row{gap:9px}
+  .inventory-stat-card{padding:13px}
+  .inventory-stat-card strong{font-size:24px}
+  .inventory-stat-card small{font-size:10px}
+  .inventory-barcode{right:12px;bottom:16px;width:24px;height:21px}
+  .inventory-visual .inventory-float{width:min(100%,260px);padding:12px}
   .sales-story-frame{padding:30px 24px}
   .sales-story-photo{object-position:62% center}
   .sales-story-shade{background:linear-gradient(180deg,#071820ed 0%,#071820af 62%,#07182070 100%)}

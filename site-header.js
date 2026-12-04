@@ -10,7 +10,7 @@
   root.innerHTML = `
     <header class="site-header">
       <nav class="header-inner" aria-label="Main navigation">
-        <a class="header-logo" href="index.html" aria-label="Invenie home"><img src="${home ? 'public/logos/White_Primary_logo_invenie.png' : 'public/logos/dark_primary_logo_invenie.png'}" alt="Invenie"></a>
+        <a class="header-logo" href="index.html" aria-label="Invenie home"><img src="public/logos/White_Primary_logo_invenie.png" alt="Invenie"></a>
         <button class="header-toggle" id="mobile-menu-button" type="button" aria-controls="navigation-menu" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
         <div class="header-menu" id="navigation-menu">
           <div class="header-menu-main">
@@ -25,7 +25,7 @@
             <a href="pricing.html"${active(['pricing.html'])}>Pricing</a>
             <div class="header-dropdown compact"><button type="button" class="header-drop-button" aria-controls="resources-menu" aria-expanded="false"${resources ? ' aria-current="page"' : ''}>Resources ${chevron}</button><div class="header-drop-panel" id="resources-menu"><a href="blog.html">Blog</a><a href="faqs.html">FAQs</a><a href="about.html">About Invenie</a><a href="${contact}">Contact</a></div></div>
           </div>
-          <div class="header-actions"><a class="header-login" href="https://app.invenie.com">Log in</a><a class="header-cta" href="https://app.invenie.com/create-account">Start free </a></div>
+          <div class="header-actions"><a class="header-login" href="https://app.invenie.com">Log in</a><a class="header-demo" href="https://calendly.com/adepelumi/60min">Book a Demo</a><a class="header-cta" href="https://app.invenie.com/create-account">Start free</a></div>
         </div>
       </nav>
     </header>`;
