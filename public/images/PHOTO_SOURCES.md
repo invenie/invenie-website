@@ -10,7 +10,6 @@ These photographs illustrate the kinds of businesses Invenie serves. The people 
 | `grocery-team.jpg` | Kampus Production | [Pexels](https://www.pexels.com/photo/men-organizing-the-products-in-a-grocery-8475203/) |
 | `warehouse-team.jpg` | User-provided image | Supplied for this website |
 | `business-insights.webp` | Ninthgrid | [Unsplash](https://unsplash.com/photos/a-woman-sitting-at-a-table-with-a-laptop-J-IBERCeDTY) |
-| `warehouse-worker.jpg` | cottonbro studio | [Pexels](https://www.pexels.com/photo/woman-wearing-grey-uniform-in-warehouse-7018655/) |
 
 The Unsplash images are used under the [Unsplash License](https://unsplash.com/license). The Pexels images are used under the [Pexels License](https://www.pexels.com/license/).
 

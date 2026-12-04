@@ -92,10 +92,10 @@
 .operations{background:#fff}
 .operations-story{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(50px,8vw,120px);align-items:center}
 .operations-photos{position:relative;height:650px;min-width:0}
-.operations-team-board{display:flex;flex-direction:column;justify-content:center;width:78%;height:100%;padding:clamp(22px,3.5vw,44px);overflow:hidden;border:1px solid #d5e5e7;border-radius:16px;background:#e7f1f2}
+.operations-team-board{display:flex;flex-direction:column;justify-content:center;width:78%;height:100%;padding:clamp(22px,3.5vw,44px);overflow:hidden;border:1px solid #42616a;border-radius:16px;background:linear-gradient(90deg,#071820b8,#07182073),url('public/images/grocery-team.jpg') center/cover}
 .team-board-heading{display:grid;gap:7px;max-width:320px;margin-bottom:25px}
-.team-board-heading span{color:#2586a0;font:800 10px Manrope,sans-serif;letter-spacing:.14em}
-.team-board-heading strong{color:#0e2832;font:800 clamp(22px,2.3vw,31px)/1.16 Manrope,sans-serif;letter-spacing:-.05em}
+.team-board-heading span{color:#9ee4f1;font:800 10px Manrope,sans-serif;letter-spacing:.14em}
+.team-board-heading strong{color:#fff;font:800 clamp(22px,2.3vw,31px)/1.16 Manrope,sans-serif;letter-spacing:-.05em}
 .team-role-list{position:relative;display:grid;gap:13px;width:min(100%,320px);margin:0;padding:0;list-style:none}
 .team-role-list::before{content:"";position:absolute;top:24px;bottom:24px;left:22px;width:2px;background:#86cbd9}
 .team-role-card{position:relative;display:flex;align-items:center;gap:13px;min-height:78px;padding:13px;border:1px solid #cfdee0;border-radius:10px;background:#fff;box-shadow:0 10px 24px #143e4510}
@@ -104,8 +104,17 @@
 .team-role-card:nth-child(3) .team-role-mark{background:#236878}
 .team-role-card strong{display:block;color:#102e38;font:800 13px/1.25 Manrope,sans-serif}
 .team-role-card p{margin:5px 0 0;color:#55717a;font-size:11px;line-height:1.35}
-.operations-team-board .team-board-foot{max-width:310px;margin:22px 0 0;color:#53737b;font-size:11px;font-weight:700}
-.operations-inset-photo{position:absolute;top:13%;right:0;width:40%;height:39%;object-fit:cover;border:6px solid #fff;border-radius:14px;box-shadow:0 16px 36px #0718202b}
+.operations-team-board .team-board-foot{max-width:310px;margin:22px 0 0;color:#edf6f7;font-size:11px;font-weight:700}
+.operations-inset-workflow{position:absolute;top:13%;right:0;display:flex;flex-direction:column;width:40%;height:39%;padding:clamp(15px,2vw,25px);overflow:hidden;border:6px solid #fff;border-radius:14px;background:#0e2832;color:#fff;box-shadow:0 16px 36px #0718202b}
+.branch-workflow-heading{display:grid;gap:5px}
+.branch-workflow-heading span{color:#8bd8e8;font:800 8px Manrope,sans-serif;letter-spacing:.12em}
+.branch-workflow-heading strong{color:#fff;font:800 clamp(14px,1.6vw,20px)/1.15 Manrope,sans-serif;letter-spacing:-.04em}
+.branch-flow-list{display:grid;justify-items:start;margin-top:auto}
+.branch-flow-node{width:100%;padding:8px 10px;border:1px solid #42626b;border-radius:7px;background:#1c3c46}
+.branch-flow-node small{display:block;color:#96c8d2;font-size:8px;font-weight:800;letter-spacing:.08em}
+.branch-flow-node strong{display:block;margin-top:2px;color:#fff;font:700 11px Manrope,sans-serif}
+.branch-flow-connector{width:2px;height:12px;margin-left:18px;background:#1ba8ce}
+.operations-inset-workflow p{margin:9px 0 0;color:#a9cbd2;font-size:9px;line-height:1.35}
 .transfer-float{position:absolute;right:0;bottom:8%;display:grid;gap:3px;width:min(245px,49%);padding:16px;border-radius:9px;background:#0e2832;color:#fff;box-shadow:0 18px 34px #0718203d}
 .transfer-float small{color:#83d6e8;font-size:9px;font-weight:800;letter-spacing:.12em}
 .transfer-float strong{font:800 16px Manrope,sans-serif}
@@ -312,7 +321,14 @@
   .team-role-card strong{font-size:11px}
   .team-role-card p{margin-top:3px;font-size:9px}
   .operations-team-board .team-board-foot{max-width:150px;margin-top:13px;font-size:9px}
-  .operations-inset-photo{width:44%;height:34%}
+  .operations-inset-workflow{width:44%;height:34%;padding:9px;border-width:4px}
+  .branch-workflow-heading span{font-size:6px}
+  .branch-workflow-heading strong{font-size:11px}
+  .branch-flow-node{padding:5px 6px}
+  .branch-flow-node small{font-size:6px}
+  .branch-flow-node strong{font-size:8px}
+  .branch-flow-connector{height:7px;margin-left:12px}
+  .operations-inset-workflow p{margin-top:5px;font-size:7px}
   .transfer-float{width:195px;max-width:55%}
   .intelligence-board{padding:13px}
   .intelligence-board-head{align-items:start;flex-direction:column;gap:9px}
