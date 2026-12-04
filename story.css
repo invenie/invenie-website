@@ -92,7 +92,19 @@
 .operations{background:#fff}
 .operations-story{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(50px,8vw,120px);align-items:center}
 .operations-photos{position:relative;height:650px;min-width:0}
-.operations-main-photo{display:block;width:78%;height:100%;object-fit:cover;object-position:center 35%;border-radius:16px}
+.operations-team-board{display:flex;flex-direction:column;justify-content:center;width:78%;height:100%;padding:clamp(22px,3.5vw,44px);overflow:hidden;border:1px solid #d5e5e7;border-radius:16px;background:#e7f1f2}
+.team-board-heading{display:grid;gap:7px;max-width:320px;margin-bottom:25px}
+.team-board-heading span{color:#2586a0;font:800 10px Manrope,sans-serif;letter-spacing:.14em}
+.team-board-heading strong{color:#0e2832;font:800 clamp(22px,2.3vw,31px)/1.16 Manrope,sans-serif;letter-spacing:-.05em}
+.team-role-list{position:relative;display:grid;gap:13px;width:min(100%,320px);margin:0;padding:0;list-style:none}
+.team-role-list::before{content:"";position:absolute;top:24px;bottom:24px;left:22px;width:2px;background:#86cbd9}
+.team-role-card{position:relative;display:flex;align-items:center;gap:13px;min-height:78px;padding:13px;border:1px solid #cfdee0;border-radius:10px;background:#fff;box-shadow:0 10px 24px #143e4510}
+.team-role-mark{display:grid;flex:none;place-items:center;width:44px;height:44px;border-radius:8px;background:#0e2832;color:#fff;font:800 15px Manrope,sans-serif}
+.team-role-card:nth-child(2) .team-role-mark{background:#168baa}
+.team-role-card:nth-child(3) .team-role-mark{background:#236878}
+.team-role-card strong{display:block;color:#102e38;font:800 13px/1.25 Manrope,sans-serif}
+.team-role-card p{margin:5px 0 0;color:#55717a;font-size:11px;line-height:1.35}
+.operations-team-board .team-board-foot{max-width:310px;margin:22px 0 0;color:#53737b;font-size:11px;font-weight:700}
 .operations-inset-photo{position:absolute;top:13%;right:0;width:40%;height:39%;object-fit:cover;border:6px solid #fff;border-radius:14px;box-shadow:0 16px 36px #0718202b}
 .transfer-float{position:absolute;right:0;bottom:8%;display:grid;gap:3px;width:min(245px,49%);padding:16px;border-radius:9px;background:#0e2832;color:#fff;box-shadow:0 18px 34px #0718203d}
 .transfer-float small{color:#83d6e8;font-size:9px;font-weight:800;letter-spacing:.12em}
@@ -289,7 +301,17 @@
   .channel-stack strong{font-size:14px}
   .channel-stack span{font-size:11px}
   .operations-photos{height:470px}
-  .operations-main-photo{width:83%}
+  .operations-team-board{justify-content:flex-start;width:83%;padding:17px}
+  .team-board-heading{gap:4px;max-width:170px;margin-bottom:16px}
+  .team-board-heading span{font-size:8px}
+  .team-board-heading strong{font-size:21px}
+  .team-role-list{gap:9px;width:min(100%,170px)}
+  .team-role-list::before{left:16px}
+  .team-role-card{gap:8px;min-height:67px;padding:9px 8px}
+  .team-role-mark{width:32px;height:32px;font-size:11px}
+  .team-role-card strong{font-size:11px}
+  .team-role-card p{margin-top:3px;font-size:9px}
+  .operations-team-board .team-board-foot{max-width:150px;margin-top:13px;font-size:9px}
   .operations-inset-photo{width:44%;height:34%}
   .transfer-float{width:195px;max-width:55%}
   .intelligence-board{padding:13px}
