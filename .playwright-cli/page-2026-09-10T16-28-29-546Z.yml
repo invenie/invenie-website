@@ -222,7 +222,7 @@
           - /url: index.html#sm5exha
       - generic [ref=f2e216]:
         - link "Instagram" [ref=f2e217] [cursor=pointer]:
-          - /url: https://www.instagram.com/app_invenie/
+          - /url: https://www.instagram.com/app.invenie/
           - generic [aria-hidden] [ref=f2e218]: 
         - link "LinkedIn" [ref=f2e219] [cursor=pointer]:
           - /url: https://www.linkedin.com/company/invenie

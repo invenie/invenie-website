@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 238" role="img" aria-labelledby="title desc">
+  <title id="title">Inventory and replenishment agent concept</title>
+  <desc id="desc">Stock drops toward a reorder level as demand rises. The agent prepares a replenishment recommendation for a person to review.</desc>
+  <defs>
+    <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#194858"/><stop offset="1" stop-color="#0e303d"/></linearGradient>
+    <linearGradient id="stock" x2="0" y2="1"><stop stop-color="#61d7e8"/><stop offset="1" stop-color="#1ba8ce"/></linearGradient>
+  </defs>
+  <rect width="600" height="238" rx="18" fill="#102f3c"/>
+  <path d="M30 185H570" stroke="#56808c" stroke-opacity=".38"/>
+  <g font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.4" font-size="10" fill="#9edbe4">
+    <text x="32" y="31">STOCK MOVEMENT</text><text x="219" y="31">SHORTAGE SIGNAL</text><text x="414" y="31">NEXT STEP</text>
+  </g>
+  <rect x="26" y="46" width="157" height="125" rx="12" fill="url(#panel)" stroke="#377184"/>
+  <g fill="none" stroke="#79aeb9" stroke-width="3" stroke-linecap="round"><path d="M45 99h119M45 146h119"/></g>
+  <g fill="#68cadd"><rect x="49" y="70" width="27" height="27" rx="3"/><rect x="80" y="70" width="27" height="27" rx="3"/><rect x="111" y="70" width="27" height="27" rx="3"/><rect x="49" y="117" width="27" height="27" rx="3"/></g>
+  <rect x="80" y="117" width="27" height="27" rx="3" fill="none" stroke="#81a8b2" stroke-dasharray="4 4"/>
+  <rect x="111" y="117" width="27" height="27" rx="3" fill="none" stroke="#81a8b2" stroke-dasharray="4 4"/>
+  <path d="M183 108h28M392 108h16" stroke="#8db9c3" stroke-width="2" stroke-dasharray="4 5"/>
+  <circle cx="212" cy="108" r="4" fill="#1ba8ce"/><circle cx="407" cy="108" r="4" fill="#1ba8ce"/>
+  <rect x="218" y="46" width="172" height="125" rx="12" fill="url(#panel)" stroke="#377184"/>
+  <path d="M239 138h130" stroke="#aab27c" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M239 82c27 4 42 16 62 18s34 15 66 55" fill="none" stroke="url(#stock)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="352" cy="137" r="7" fill="#e7b966" stroke="#0e303d" stroke-width="3"/>
+  <text x="238" y="161" fill="#b9d2d7" font-family="Arial,sans-serif" font-size="10">Reorder level</text>
+  <rect x="414" y="46" width="158" height="125" rx="12" fill="#eaf7f7"/>
+  <rect x="431" y="62" width="68" height="7" rx="3.5" fill="#a5c9d0"/>
+  <rect x="431" y="81" width="108" height="10" rx="5" fill="#0e4858"/>
+  <rect x="431" y="101" width="89" height="7" rx="3.5" fill="#9fbcc3"/>
+  <rect x="431" y="119" width="124" height="34" rx="7" fill="#1ba8ce"/>
+  <text x="493" y="140" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="11">Review suggestion</text>
+  <g font-family="Arial,sans-serif" font-size="11" fill="#c8e2e6"><text x="31" y="210">Stock levels and sales pace</text><text x="219" y="210">Possible shortage detected</text><text x="414" y="210">Recommendation prepared</text></g>
+</svg>

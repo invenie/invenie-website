@@ -1,0 +1,153 @@
+/* The inner pages share the homepage's ink, cyan, typography and surface rhythm. */
+.pricing-page{
+  --primary-color:#0e2832;
+  --secondary-color:#071820;
+  --gray-text-color:#526c74;
+  --light-border-color:#d7e5e6;
+  --light-background-color:#e8f2f2;
+  --font-family-heading:'Manrope',sans-serif;
+  --primary-button-bg-color:#1ba8ce;
+  --primary-button-hover-bg-color:#148caf;
+  background:#f6f7f3;color:#071820;font-family:'DM Sans',sans-serif;
+}
+.pricing-page .pricing-container{width:min(100% - 48px,1300px)}
+.pricing-page h1,.pricing-page h2,.pricing-page h3,.pricing-page h4{font-family:'Manrope',sans-serif;text-wrap:balance}
+.pricing-page p{line-height:1.65}
+.pricing-page .site-header{background:#071820;border-bottom-color:#ffffff20;color:#fff;backdrop-filter:none}
+.pricing-page .site-header a,.pricing-page .site-header button{color:#e4f0f2}
+.pricing-page .site-header a:hover,.pricing-page .site-header button:hover,.pricing-page .site-header [aria-current=page]{color:#78d7e9}
+.pricing-page .site-header .header-cta{background:#1ba8ce;color:#fff}
+.pricing-page .site-header .header-cta:hover{background:#148caf;color:#fff}
+.pricing-page .header-drop-panel a,.pricing-page .header-drop-panel a:hover{color:#071820}
+.pricing-page .header-drop-panel a span{color:#607880}
+.pricing-page .header-toggle span{background:#fff}
+
+.pricing-page .pricing-hero,.pricing-page .resource-hero{position:relative;isolation:isolate;overflow:hidden;background:#071820;color:#fff;padding:clamp(62px,7vw,100px) 0 clamp(66px,7vw,100px)}
+.pricing-page .pricing-hero::before,.pricing-page .resource-hero::before{content:"";position:absolute;inset:auto -10% -85% 55%;z-index:-1;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#1ba8ce22,transparent 65%);pointer-events:none}
+.pricing-page .pricing-hero-grid,.pricing-page .resource-hero-grid{grid-template-columns:minmax(0,1.04fr) minmax(340px,.96fr);gap:clamp(35px,5vw,80px)}
+.pricing-page .pricing-eyebrow{margin-bottom:19px;color:#178daa;font:800 10px/1.4 'Manrope',sans-serif;letter-spacing:.16em}
+.pricing-page .pricing-hero .pricing-eyebrow,.pricing-page .resource-hero .pricing-eyebrow{color:#86d8e9}
+.pricing-page .pricing-eyebrow::before{width:22px;height:2px;border-radius:0;background:currentColor}
+.pricing-page .pricing-hero h1,.pricing-page .resource-hero h1{max-width:790px;color:#fff;font-size:clamp(2.8rem,5.2vw,5.2rem);line-height:1.04;letter-spacing:-.065em}
+.pricing-page .pricing-hero-text,.pricing-page .resource-hero-text{max-width:580px;margin-top:24px;color:#bfd4d9;font-size:clamp(16px,1.5vw,19px);font-weight:400}
+.pricing-page .pricing-hero-actions{gap:12px;margin-top:30px}
+.pricing-page .pricing-button{min-height:48px;padding:12px 21px;border-radius:8px;font:700 13px/1.3 'DM Sans',sans-serif}
+.pricing-page .pricing-button:not(.pricing-button-white):not(.pricing-button-light){border-color:#1ba8ce;background:#1ba8ce;color:#fff}
+.pricing-page .pricing-button:not(.pricing-button-white):not(.pricing-button-light):hover{border-color:#148caf;background:#148caf}
+.pricing-page .pricing-hero .pricing-button-light,.pricing-page .resource-hero .pricing-button-light{border-color:#698b94;color:#e8f5f7}
+.pricing-page .pricing-hero .pricing-button-light:hover,.pricing-page .resource-hero .pricing-button-light:hover{border-color:#1ba8ce;background:#1ba8ce;color:#fff}
+.pricing-page .pricing-button-white{border-color:#fff;background:#fff;color:#071820}
+.pricing-page .pricing-button-white:hover{border-color:#d9f1f5;background:#d9f1f5;color:#071820}
+.pricing-page .pricing-hero-card,.pricing-page .resource-highlight-card{min-height:380px;padding:clamp(28px,3vw,42px);overflow:hidden;border:1px solid #ffffff36;border-radius:16px;background:#153642;color:#fff;box-shadow:0 25px 60px #0003}
+.pricing-page .pricing-hero-card::before,.pricing-page .resource-highlight-card::before{display:none}
+.pricing-page .pricing-hero-card>span,.pricing-page .resource-highlight-card .resource-tag{border:1px solid #b2e4ed55;border-radius:5px;background:#0d2e3bbd;color:#9ee1ed;font-size:10px;letter-spacing:.12em}
+.pricing-page .pricing-hero-card h2,.pricing-page .resource-highlight-card h2{position:relative;max-width:550px;margin-top:22px;color:#fff;font-size:clamp(25px,2.7vw,38px);line-height:1.13;letter-spacing:-.05em}
+.pricing-page .pricing-hero-card p,.pricing-page .resource-highlight-card p{position:relative;max-width:480px;color:#d0e4e7;font-size:15px;font-weight:400}
+.pricing-page .resource-highlight-card{display:flex;flex-direction:column;justify-content:flex-end;min-height:460px;background-position:center;background-size:cover}
+.pricing-page .resource-tag,.pricing-page .pricing-plan-badge{border-radius:5px;background:#e6f3f4;color:#116e86;font-size:10px;letter-spacing:.1em}
+.solutions-page .resource-highlight-card{background-image:linear-gradient(180deg,#07182013 0%,#071820d9 76%),url('public/images/lagos-modern-warehouse.jpg')}
+.about-page .resource-highlight-card{background-image:linear-gradient(180deg,#07182008 0%,#071820e6 83%),url('public/images/warehouse-team.jpg')}
+.blog-page .resource-highlight-card{background-image:linear-gradient(180deg,#0718200d 0%,#071820e6 83%),url('public/images/boutique-shopping.webp')}
+.faqs-page .resource-highlight-card{background-image:linear-gradient(180deg,#07182008 0%,#071820e6 83%),url('public/images/grocery-team.jpg')}
+.pricing-page .pricing-hero-card{background:linear-gradient(180deg,#123441f2,#123441f5),url('public/images/retail-customers.webp') center/cover}
+.pricing-page .pricing-quick-stats{position:relative;gap:8px}
+.pricing-page .pricing-quick-stats div{border:1px solid #ffffff2f;border-radius:8px;background:#ffffffed;padding:14px}
+.pricing-page .pricing-quick-stats strong{color:#0a3441;font-size:clamp(22px,2.2vw,30px)}
+.pricing-page .pricing-quick-stats small{color:#526c74;font-size:11px;line-height:1.4}
+
+.pricing-page .pricing-section,.pricing-page .platform-section{padding:clamp(62px,7vw,100px) 0}
+.pricing-page .pricing-section:nth-of-type(even),.pricing-page .platform-section{background:#fff}
+.pricing-page .pricing-section-heading{gap:30px;margin-bottom:34px}
+.pricing-page .pricing-section-heading h2,.pricing-page .platform-section h2{max-width:770px;color:#071820;font-size:clamp(2.1rem,4vw,3.8rem);line-height:1.12;letter-spacing:-.055em}
+.pricing-page .pricing-section-heading p,.pricing-page .pricing-muted,.pricing-page .platform-section p:not(.pricing-eyebrow){color:#526c74;font-size:16px;font-weight:400}
+.pricing-page .pricing-plan-card,.pricing-page .resource-article-card,.pricing-page .resource-faq-list article,.pricing-page .resource-faq-sidebar,.pricing-page .solution-card,.pricing-page .solution-workflow,.pricing-page .solution-use-case-grid article,.pricing-page .pricing-faq-grid article,.pricing-page .article-content,.pricing-page .article-sidebar-card,.pricing-page .article-loading,.pricing-page .article-error{border-color:#d7e5e6;border-radius:14px;box-shadow:0 14px 36px #143e4510}
+.pricing-page .pricing-plan-card.is-featured{border-color:#1ba8ce;box-shadow:0 17px 48px #1ba8ce1c}
+.pricing-page .pricing-plan-card h3,.pricing-page .resource-article-card h3,.pricing-page .solution-card h3,.pricing-page .solution-use-case-grid h3{color:#071820}
+.pricing-page .pricing-plan-description,.pricing-page .resource-article-card p,.pricing-page .solution-card p,.pricing-page .solution-use-case-grid p,.pricing-page .resource-faq-list p,.pricing-page .pricing-faq-grid p{color:#526c74;font-weight:400}
+.pricing-page .pricing-price-line strong{color:#0e2832;font-variant-numeric:tabular-nums}
+.pricing-page .pricing-billing-toggle{border-radius:9px;box-shadow:none}
+.pricing-page .pricing-billing-toggle button{border-radius:6px;font-weight:700}
+.pricing-page .pricing-billing-toggle button.is-active{background:#0e2832}
+.pricing-page .pricing-table-wrap{border-radius:14px;box-shadow:none}
+.pricing-page .pricing-table th{background:#e8f2f2;color:#0e2832}
+.pricing-page .pricing-table td{color:#263f48}
+.pricing-page .pricing-cta{border:1px solid #294d58;border-radius:16px;background:#0e2832;padding:clamp(32px,5vw,62px)}
+.pricing-page .pricing-cta h2{color:#fff;font-size:clamp(2rem,3.7vw,3.7rem)}
+.pricing-page .pricing-cta p:not(.pricing-eyebrow){color:#c4d9dc;font-size:16px}
+.pricing-page .pricing-cta .cta-secondary{color:#d7edf0}
+.pricing-page .pricing-footer{background:#071820;padding:52px 0 30px}
+.pricing-page .pricing-footer-brand{color:#fff;font-family:'Manrope',sans-serif;font-size:28px;letter-spacing:-.04em}
+.pricing-page .pricing-footer-links a{color:#c0d2d7;font-size:13px}
+.pricing-page .pricing-footer-links a:hover{color:#82d8ea}
+.pricing-page .pricing-social-links a{width:38px;height:38px;background:#183842;color:#cbe6eb}
+.pricing-page .pricing-social-links a:hover{background:#1ba8ce;color:#fff}
+.pricing-page .pricing-copyright{color:#9db7bf;font-size:12px}
+
+.solutions-page #solution-map .solution-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.solutions-page #solution-map .solution-card:first-child{background:#e8f2f2}
+.solutions-page #selling .solution-card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.solutions-page .solution-card{padding:clamp(23px,2.6vw,34px)}
+.solutions-page .solution-card h3{margin-top:14px}
+.solutions-page .solution-card ul{border-top:1px solid #d7e5e6;padding-top:18px}
+.solutions-page .solution-workflow{border-color:#b9dce4;background:#e8f2f2}
+.solutions-page .solution-step-list article{border:1px solid #d7e5e6;border-radius:9px;background:#fff}
+.solutions-page .solution-step-list span{border-radius:6px;background:#0e2832}
+.about-page .platform-split{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.about-page .platform-growth-list{gap:0;padding:10px 28px;border:1px solid #d7e5e6;border-radius:14px;background:#e8f2f2}
+.about-page .platform-growth-list div{grid-template-columns:1fr 1.5fr;gap:20px;padding:24px 0;border:0;border-bottom:1px solid #c7dadd;border-radius:0;background:transparent}
+.about-page .platform-growth-list div:last-child{border-bottom:0}
+.about-page .platform-growth-list strong{color:#0e2832;font-size:18px}
+.about-page .platform-growth-list span{color:#526c74;font-size:15px}
+.blog-page .resource-card-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.blog-page .resource-article-card{min-height:320px;padding:26px;background:#fff}
+.blog-page .resource-article-card:first-child{grid-column:span 2;background:linear-gradient(90deg,#071820eb,#07182070),url('public/images/lagos-modern-warehouse.jpg') center/cover;color:#fff}
+.blog-page .resource-article-card:first-child h3,.blog-page .resource-article-card:first-child p,.blog-page .resource-article-card:first-child li,.blog-page .resource-article-card:first-child .resource-read-more{color:#fff}
+.blog-page .resource-article-card:first-child .resource-tag{background:#0e2832;color:#a9e2ed}
+.blog-page .resource-article-card:first-child h3{max-width:520px;font-size:clamp(28px,3vw,42px)}
+.blog-page .resource-article-link:hover{transform:translateY(-3px);box-shadow:0 18px 42px #143e4522}
+.faqs-page .resource-faq-sidebar{top:104px;padding:23px}
+.faqs-page .resource-faq-sidebar a{border-radius:6px;font-weight:600}
+.faqs-page .resource-faq-sidebar a:hover{background:#e8f2f2;color:#087c9a}
+.faqs-page .resource-faq-list article{padding:clamp(22px,2.8vw,32px)}
+.faqs-page .resource-faq-list h2{font-size:21px}
+.article-page .article-shell{padding:clamp(52px,6vw,90px) 0}
+.article-page .article-header{overflow:hidden;border:1px solid #294d58;border-radius:16px;background:#0e2832;color:#fff;box-shadow:none}
+.article-page .article-header h1{color:#fff;font-size:clamp(2.7rem,5.2vw,5rem);line-height:1.06;letter-spacing:-.06em}
+.article-page .article-header p{color:#c4d9dc;font-weight:400}
+.article-page .article-meta{color:#a6dfe9}
+.article-page .article-meta span{border-radius:5px;background:#234956}
+.article-page .article-content p,.article-page .article-content li{color:#344e57;font-weight:400}
+.article-page .article-related-list a{border-radius:8px;background:#e8f2f2}
+.article-page .article-back-link{color:#087c9a}
+
+@media(max-width:1050px){
+  .pricing-page .header-menu{background:#071820;border-bottom-color:#ffffff20}
+  .pricing-page .header-menu-main>a,.pricing-page .header-drop-button{border-bottom-color:#ffffff20}
+  .pricing-page .header-drop-panel{background:#fff}
+  .solutions-page #solution-map .solution-card-grid,.solutions-page #selling .solution-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .blog-page .resource-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .pricing-page .pricing-hero-grid,.pricing-page .resource-hero-grid,.about-page .platform-split{grid-template-columns:1fr}
+  .pricing-page .pricing-hero-card,.pricing-page .resource-highlight-card{min-height:300px}
+  .pricing-page .resource-highlight-card{min-height:360px}
+  .pricing-page .pricing-section-heading{grid-template-columns:1fr}
+  .pricing-page .pricing-quick-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pricing-page .pricing-footer-inner{align-items:flex-start;text-align:left}
+}
+@media(max-width:600px){
+  .pricing-page .pricing-container{width:min(100% - 32px,1300px)}
+  .pricing-page .pricing-hero,.pricing-page .resource-hero{padding:46px 0 54px}
+  .pricing-page .pricing-hero h1,.pricing-page .resource-hero h1{font-size:clamp(2.4rem,10vw,3.35rem)}
+  .pricing-page .resource-highlight-card{min-height:320px}
+  .pricing-page .pricing-hero-card{min-height:0}
+  .pricing-page .pricing-quick-stats{display:grid;grid-template-columns:1fr;gap:6px}
+  .pricing-page .pricing-quick-stats div{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .pricing-page .pricing-quick-stats small{text-align:right}
+  .pricing-page .pricing-section,.pricing-page .platform-section{padding:56px 0}
+  .solutions-page #solution-map .solution-card-grid,.solutions-page #selling .solution-card-grid,.blog-page .resource-card-grid{grid-template-columns:1fr}
+  .blog-page .resource-article-card:first-child{grid-column:auto}
+  .about-page .platform-growth-list div{grid-template-columns:1fr;gap:4px}
+  .pricing-page .pricing-footer-links{gap:14px 18px}
+}
+@media(prefers-reduced-motion:reduce){.pricing-page .pricing-button,.pricing-page .resource-article-link{transition:none}}
