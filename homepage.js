@@ -188,6 +188,32 @@
     }), { threshold: .08 });
     reveals.forEach(element => observer.observe(element));
   } else reveals.forEach(element => element.classList.add('in-view'));
+  const intelligenceBoard = document.querySelector('.intelligence-board');
+  if (intelligenceBoard && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const counters = [...intelligenceBoard.querySelectorAll('[data-insight-counter]')];
+    const counterObserver = new IntersectionObserver(entries => {
+      if (!entries[0].isIntersecting) return;
+      counterObserver.disconnect();
+      const start = performance.now();
+      const duration = 1100;
+      const animate = now => {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        counters.forEach(counter => {
+          const unit = counter.dataset.unit;
+          const decimals = unit === 'm' ? 2 : 0;
+          const value = Number(counter.dataset.insightCounter) * eased;
+          counter.textContent = '₦' + value.toLocaleString('en-NG', {
+            minimumFractionDigits: decimals,
+            maximumFractionDigits: decimals
+          }) + unit;
+        });
+        if (progress < 1) requestAnimationFrame(animate);
+      };
+      requestAnimationFrame(animate);
+    }, { threshold: .2 });
+    counterObserver.observe(intelligenceBoard);
+  }
   const contactForm = document.querySelector('[data-landingsite-contact-form]');
   if (contactForm) {
     const status = document.getElementById('contact-status');
